@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-11T23:27:00Z",
+  "_captured_run_id": "r_019eb8ff76f870a0be208a77f2b4844d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 15 rows from DATALINES.",
+    "NOTE: PROC GLM statement used.",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": ["[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

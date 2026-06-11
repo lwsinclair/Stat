@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_time_series_basics",
+  "source_file": "시계열/시계열1.sas",
+  "source_blob_sha": "",
+  "source_commit": "11dda76",
+  "tier": "real_data",
+  "notes": "Time series data input with DATALINES, automatic time index generation, and white noise simulation with rannor(); no external data needed"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_proc_arima_ar1",
+  "source_file": "시계열/시계열2.sas",
+  "source_blob_sha": "",
+  "source_commit": "11dda76",
+  "tier": "real_data",
+  "notes": "AR(1) model simulation with phi=0.5, PROC ARIMA identification and 5-step forecast; synthetic data generated with rannor(), no external files"
+}

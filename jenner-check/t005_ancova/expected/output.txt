@@ -1,0 +1,40 @@
+                    The CORR Procedure
+                            2 Variables:    x   y
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+x                8  268.35000  28.69415  2146.80000  209.30000  302.10000
+y                8   24.86250   6.15768   198.90000   11.20000   31.00000
+   Pearson Correlation Coefficients, N = 8
+          Prob > |r| under H0: Rho=0
+                   x         y
+--------  --------  --------
+x          1.00000   0.92009
+              .       0.0012
+y          0.92009   1.00000
+            0.0012      .
+                         The GLM Procedure                         
+                       Dependent Variable: y                       
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+ab               1        80.01125     80.01125     13.72    0.0208
+x                1       153.36075    153.36075     26.30    0.0068
+ab:x             1         8.71971      8.71971      1.50    0.2885
+Error            4        23.32704      5.83176                    
+
+Root MSE           2.41490    R-Square            0.9121
+Adj R-Sq            0.8462
+
+                         The GLM Procedure                         
+                       Dependent Variable: y                       
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+ab               1        80.01125     80.01125     12.48    0.0167
+x                1       153.36075    153.36075     23.93    0.0045
+Error            5        32.04675      6.40935                    
+
+Root MSE           2.53167    R-Square            0.8793
+Adj R-Sq            0.8310
+

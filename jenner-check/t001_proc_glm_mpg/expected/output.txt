@@ -1,0 +1,30 @@
+                         The GLM Procedure
+                      Dependent Variable: mpg
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+x                1       118.33929    118.33929     11.90    0.0048
+Error           12       119.37500      9.94792
+
+Root MSE           3.15403    R-Square            0.4978
+Adj R-Sq            0.4560
+
+               The TTEST Procedure
+                  Variable:  mpg
+
+x                  N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+ferrari            6   20.5000    2.3452    0.9574
+porsche            8   26.3750    3.6228    1.2809
+Diff (1-2)             -5.8750
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            12     -3.45    0.0048
+Satterthwaite  Unequal        11.8     -3.67    0.0033
+
+   Equality of Variances
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      2.39    0.3554

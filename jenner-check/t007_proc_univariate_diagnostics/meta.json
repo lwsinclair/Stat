@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_proc_univariate_diagnostics",
+  "source_file": "실험계획/실험 6 모형진단.sas",
+  "source_blob_sha": "",
+  "source_commit": "11dda76",
+  "tier": "real_data",
+  "notes": "Residual analysis for cigarette tar ANOVA: PROC GLM with residual output, PROC UNIVARIATE normality test, Bartlett homogeneity test; inline DATALINES"
+}

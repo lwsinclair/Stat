@@ -1,0 +1,110 @@
+                         The GLM Procedure                         
+                      Dependent Variable: tar                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+company          2         0.00617      0.00309      4.87    0.0282
+Error           12         0.00760      0.00063                    
+
+Root MSE           0.02517    R-Square            0.4482
+Adj R-Sq            0.3562
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  res
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                        0.000000    Sum Observations            0.000000
+Std Deviation               0.023299    Variance                    0.000543
+Skewness                    1.027468    Kurtosis                    0.665664
+Uncorrected SS              0.007600    Corrected SS                0.007600
+Coeff Variation                    .    Std Error Mean              0.006016
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean       0.000000  Std Deviation  0.023299
+Median    -0.008000  Variance       0.000543
+Mode      -0.016000  Range          0.084000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.030000
+1%          -0.030000
+5%          -0.030000
+10%         -0.026000
+25% Q1      -0.016000
+50% Median  -0.008000
+75% Q3       0.010000
+90%          0.032000
+95%          0.054000
+99%          0.054000
+100% Max     0.054000
+
+         Extreme Observations          
+
+Lowest               Highest           
+--------  ---------  --------  --------
+Value     -0.030000  Value     0.004000
+Value     -0.026000  Value     0.010000
+Value     -0.018000  Value     0.030000
+Value     -0.016000  Value     0.032000
+Value     -0.016000  Value     0.054000
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.915228146  0.162849085
+Kolmogorov-Smirnov  0.167668769  0.73306336
+Anderson-Darling    0.520525069       0.1
+Cramer-von Mises    0.087613799  0.655813451
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t                 0         1
+Sign                     -0.5         1
+Signed Rank               -11  0.729891041
+
+                         The GLM Procedure                         
+                      Dependent Variable: tar                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+company          2         0.00617      0.00309      4.87    0.0282
+Error           12         0.00760      0.00063                    
+
+Root MSE           0.02517    R-Square            0.4482
+Adj R-Sq            0.3562
+
+       Means for Effect: company       
+
+Level          Mean   Std Dev         N
+---------  --------  --------  --------
+cambridge   0.20000   0.02236         5
+carlton     0.15600   0.03209         5
+now         0.19800   0.01924         5
+
+Bartlett's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   1.0352    0.5959
+

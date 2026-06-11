@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-11T23:19:00Z",
+  "_captured_run_id": "r_019eb8faf38d7732939a746b3cab5cd9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 14 rows from DATALINES.",
+    "NOTE: Wrote mpg_highway (14 rows, 2 columns).",
+    "NOTE: PROC GLM statement used.",
+    "NOTE: PROC TTEST statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

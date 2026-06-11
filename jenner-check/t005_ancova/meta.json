@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_ancova",
+  "source_file": "실험계획/실험14 ANCOVA.sas",
+  "source_blob_sha": "",
+  "source_commit": "11dda76",
+  "tier": "real_data",
+  "notes": "ANCOVA for sheep weight gain study: PROC CORR for pre-experiment correlation, PROC GLM for interaction test and covariate-adjusted treatment comparison; inline DATALINES"
+}

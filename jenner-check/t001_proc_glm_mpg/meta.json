@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_proc_glm_mpg",
+  "source_file": "실험계획/실험 1 proc glm.sas",
+  "source_blob_sha": "",
+  "source_commit": "11dda76",
+  "tier": "real_data",
+  "notes": "One-way ANOVA and two-sample t-test comparing Ferrari vs Porsche highway MPG; inline DATALINES, no edits needed"
+}

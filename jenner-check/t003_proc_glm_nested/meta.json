@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_proc_glm_nested",
+  "source_file": "실험계획/실험 8 내포효과모형 .sas",
+  "source_blob_sha": "",
+  "source_commit": "11dda76",
+  "tier": "real_data",
+  "notes": "Nested effects model (B nested within A) with PROC GLM; compact inline data, no edits needed"
+}

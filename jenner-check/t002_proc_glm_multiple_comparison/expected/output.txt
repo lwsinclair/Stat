@@ -1,0 +1,86 @@
+                         The GLM Procedure                         
+                     Dependent Variable: gain                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+feed             5       336.08667     67.21733      6.17    0.0233
+Error            6        65.38000     10.89667                    
+
+Root MSE           3.30101    R-Square            0.8371
+Adj R-Sq            0.7014
+
+        Means for Effect: feed        
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+feed1     30.50000   4.38406         2
+feed2     21.75000   5.72756         2
+feed3     18.70000   2.40416         2
+feed4     22.35000   0.91924         2
+feed5     12.85000   0.77782         2
+feed6     19.05000   2.47487         2
+
+                   t Tests (LSD) for feed                   
+
+Group 1   Group 2   Difference       LSD  Pr > |t|  Sig     
+--------  --------  ----------  --------  --------  --------
+feed1     feed2        8.75000   8.07728    0.0380  ***     
+feed1     feed3       11.80000   8.07728    0.0117  ***     
+feed1     feed4        8.15000   8.07728    0.0485  ***     
+feed1     feed5       17.65000   8.07728    0.0017  ***     
+feed1     feed6       11.45000   8.07728    0.0133  ***     
+feed2     feed3        3.05000   8.07728    0.3912          
+feed2     feed4       -0.60000   8.07728    0.8618          
+feed2     feed5        8.90000   8.07728    0.0358  ***     
+feed2     feed6        2.70000   8.07728    0.4447          
+feed3     feed4       -3.65000   8.07728    0.3112          
+feed3     feed5        5.85000   8.07728    0.1267          
+feed3     feed6       -0.35000   8.07728    0.9190          
+feed4     feed5        9.50000   8.07728    0.0281  ***     
+feed4     feed6        3.30000   8.07728    0.3561          
+feed5     feed6       -6.20000   8.07728    0.1094          
+
+                         The GLM Procedure                         
+                     Dependent Variable: gain                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+feed             5       336.08667     67.21733      6.17    0.0233
+Error            6        65.38000     10.89667                    
+
+Root MSE           3.30101    R-Square            0.8371
+Adj R-Sq            0.7014
+
+        Means for Effect: feed        
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+feed1     30.50000   4.38406         2
+feed2     21.75000   5.72756         2
+feed3     18.70000   2.40416         2
+feed4     22.35000   0.91924         2
+feed5     12.85000   0.77782         2
+feed6     19.05000   2.47487         2
+
+                         The GLM Procedure                         
+                     Dependent Variable: gain                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+feed             5       336.08667     67.21733      6.17    0.0233
+Error            6        65.38000     10.89667                    
+
+Root MSE           3.30101    R-Square            0.8371
+Adj R-Sq            0.7014
+
+        Means for Effect: feed        
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+feed1     30.50000   4.38406         2
+feed2     21.75000   5.72756         2
+feed3     18.70000   2.40416         2
+feed4     22.35000   0.91924         2
+feed5     12.85000   0.77782         2
+feed6     19.05000   2.47487         2
+

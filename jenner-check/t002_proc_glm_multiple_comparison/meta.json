@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_proc_glm_multiple_comparison",
+  "source_file": "실험계획/실험 5 다중비교.sas",
+  "source_blob_sha": "",
+  "source_commit": "11dda76",
+  "tier": "real_data",
+  "notes": "Multiple comparison tests (LSD, Tukey, Scheffe) for feed gain experiment with 6 treatment levels; inline DATALINES, no edits needed"
+}

@@ -1,0 +1,12 @@
+                         The GLM Procedure                         
+                       Dependent Variable: y                       
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+a                1         0.18000      0.18000    800.00    <.0001
+a:b              2         0.07785      0.03893    173.00    0.0001
+Error            4         0.00090      0.00023                    
+
+Root MSE           0.01500    R-Square            0.9965
+Adj R-Sq            0.9939
+
